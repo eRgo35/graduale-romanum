@@ -1,3 +1,26 @@
+<p align="center">
+  <img src="docs/images/readme/hero.svg" width="100%" alt="Graduale Romanum: Gregorian chant in modern notation, with Latin text and Polish translation. Below, the first line of the Kyrie of Missa VIII De Angelis.">
+</p>
+
+<p align="center">
+  <a href="https://github.com/eRgo35/graduale-romanum/releases/latest"><img src="https://img.shields.io/github/v/release/eRgo35/graduale-romanum" alt="Latest release"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC0%201.0-aa1414" alt="CC0 1.0 license"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/eRgo35/graduale-romanum/releases/latest"><b>Download the PDFs</b></a> ·
+  <a href="#contents">Contents</a> ·
+  <a href="#how-it-works">How it works</a> ·
+  <a href="#build">Build</a> ·
+  <a href="ATTRIBUTION.md">Attribution</a>
+</p>
+
+<p align="center">
+  <img src="docs/images/readme/showcase.png" width="100%" alt="Four pages of the Kyriale book: the title page, the Kyrie and the Gloria of Missa VIII De Angelis, and the Dies irae from the Requiem">
+</p>
+
+<p align="center"><sub>Pages from <code>kyriale.pdf</code>: the title page, Missa VIII and the Requiem.</sub></p>
+
 # Graduale Romanum
 
 Gregorian chant from the Graduale Romanum transcribed into modern notation
@@ -22,6 +45,12 @@ Each `missa-*` directory holds its gabc sources, generated LilyPond scores,
 booklet source, built PDF and `Makefile`. Its booklet `\input`s the shared
 parts from `shared/`. Sources, transcribers and reference editions are
 credited in [`ATTRIBUTION.md`](ATTRIBUTION.md).
+
+## How it works
+
+<p align="center">
+  <img src="docs/images/readme/how-it-works.svg" width="100%" alt="The gabc source of a chant is converted to LilyPond by gabc2ly.py, and LuaLaTeX typesets the score with the Latin text and its Polish translation">
+</p>
 
 ## Build
 
